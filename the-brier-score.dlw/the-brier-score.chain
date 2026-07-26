@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1593
+slug  : the-brier-score
+seal  : 55e9be94fa6c73bff594bdb30ada8b61c29d26a3b5428d61636e4308d0809a79
+prev  : f4ad99b87200c27211c9ce45dda8ac8b85d02cf117bbadd210145b3b05b2d84d
+link  : eed9fd9cbc2848216dfb8c94b6acf9a98491010fb20cc440160ba067f906e91a
+head  : dd5ff5d92ddd75a55480527df5f70b09444a5e17553589a2b0c6e9df9856e711
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
